@@ -1,0 +1,7 @@
+﻿name = "jasna-ltx"
+compatibility_date = "2026-11-20"
+pages_build_output_dir = "."
+
+[[kv_namespaces]]
+binding = "LTX_KV"
+id = "a6ccf1b7bec841cf946d92d93dc2615e"
