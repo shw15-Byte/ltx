@@ -1,5 +1,5 @@
 // POST /api/sync  -> 触发 GitHub Actions 更新工作流
-const REPO = 'shw15-Byte/Itx';
+const REPO = 'shw15-Byte/ltx';
 const WF = 'sync.yml';
 
 export async function onRequestPost({ env }) {
